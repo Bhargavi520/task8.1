@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        #country_ans {
+            color: black;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>Select a Country</h3>
+        <select name="" id="country" onchange="country()">
+            <option value="">-</option>
+            <option value="India">India</option>
+            <option value="USA">USA</option>
+            <option value="Nepal">Nepal</option>
+            <option value="China">China</option>
+            <option value="Japan">Japan</option>
+        </select>
+    <h3 id="country_ans"></h3>
+    <script>
+        function country() {
+            let s = document.getElementById("country").value;
+            let ans = "";
+            if (s == "India") {
+                ans = "New Delhi";
+            }
+            else if (s == "USA") {
+                ans = "Washington dc";
+            }
+            else if (s == "Nepal") {
+                ans = "kathmandu";
+            }
+            else if (s == "China") {
+                ans = "beijing";
+            }
+            else if (s =="Japan") {
+                ans = "tokyo";
+            }
+            document.getElementById("country_ans").innerHTML = ans;
+        }
+    </script>
+</body>
+
+</html>
